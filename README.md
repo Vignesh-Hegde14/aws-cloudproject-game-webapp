@@ -173,8 +173,7 @@ Skills Demonstrated
 
 Author
 
-Suhaan S Safaliga
-
+Vignesh B Hegde
 Bachelor of Computer Applications (BCA)
 
 AWS Cloud Engineering Project
